@@ -1,0 +1,22 @@
+# AP News Auto Pipeline - Python Dependencies
+#
+# For local development:
+#   pip install -r requirements.txt
+#
+# For Lambda deployment, use the platform-specific install in the README
+# to ensure Linux-compatible binaries are included in the deployment package.
+
+# Web scraping and content extraction
+trafilatura>=1.8.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+lxml-html-clean>=0.1.0
+
+# HTTP client
+requests>=2.31.0
+
+# Feed parsing (used for potential RSS fallback)
+feedparser>=6.0.0
+
+# AWS SDK (included in Lambda runtime, needed for local testing)
+boto3>=1.34.0
